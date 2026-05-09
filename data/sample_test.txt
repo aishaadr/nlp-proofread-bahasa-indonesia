@@ -1,0 +1,7 @@
+Pada jaman modern ini, banyak aktifitas yang dilakukan dimana saja. Tehnik penulisan yang benar sangat dibutuhkan dalam dunia akademik. Banyak mahasiswa yang masih menggunakan kata-kata tidak baku seperti nasehat, ijin, dan praktek.
+
+Analisa data menunjukkan bahwa kwalitas penulisan mahasiswa masih perlu diperbaiki. Sistim evaluasi yang ada saat ini belum cukup efektif untuk mendeteksi kesalahan penulisan secara otomatis. Metoda yang digunakan masih bersifat manual dan memakan waktu lama.
+
+Resiko kesalahan penulisan dalam dokumen akademik sangat tinggi. Banyak mahasiswa yang tidak mengetahui bahwa kata "propinsi" seharusnya ditulis "provinsi". Selain itu, penulisan kata depan seperti "dimana" dan "disini" juga sering salah karena seharusnya ditulis terpisah menjadi "di mana" dan "di sini".
+
+Oleh karena itu, dibutuhkan sebuah sistim koreksi otomatis yang dapat membantu mahasiswa memperbaiki kesalahan penulisan mereka. Tehnologi kecerdasan buatan dapat dimanfaatkan untuk membuat alat koreksi yang efektif dan efisien.
